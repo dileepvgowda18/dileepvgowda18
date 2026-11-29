@@ -7,7 +7,7 @@
 
 📚 Currently learning Flask, FastAPI, React, JavaScript, PostgreSQL and SQL.
 
-🚀 Building real-world projects every week<br>
+🚀 Building real-world projects every week.<br>
 💻  Practicing DSA <br>
 📫 Reach me: [dileepvgowda31@gmail.com](mailto:dileepvgowda31@gmail.com)
 
