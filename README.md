@@ -5,7 +5,7 @@
 
 💻 Full-Stack Web Developer | Python & JavaScript.
 
-📚 Currently learning Flask, FastAPI, React, JavaScript, PostgreSQL and SQL.
+📚 Currently learning  FastAPI, React, JavaScript, PostgreSQL and SQL.
 
 🚀 Building real-world projects every week. <br>
 💻  Practicing DSA <br>
